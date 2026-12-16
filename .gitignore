@@ -1,0 +1,16 @@
+# Dependencies and build output (any project, any depth)
+node_modules/
+dist/
+build/
+
+# Secrets: never commit real environment files
+.env
+.env.*
+!.env.example
+
+# OS and editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
