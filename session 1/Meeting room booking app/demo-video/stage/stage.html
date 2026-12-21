@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeting Room Tracker: demo stage</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0f172a; font-family: system-ui, "Segoe UI", sans-serif; color: #fff; overflow: hidden; }
+    .screen { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; text-align: center; }
+    .screen.on { display: flex; }
+    .title h1 { font-size: 64px; margin: 0 0 14px; letter-spacing: -0.5px; }
+    .title p { font-size: 26px; margin: 0; color: #cbd5e1; }
+    .title .badge { display: inline-block; margin-top: 28px; padding: 8px 16px; border-radius: 999px; background: #1e293b; color: #93c5fd; font-size: 18px; }
+    .popup-wrap { gap: 40px; }
+    .popup-frame { width: 400px; height: 580px; border: 0; border-radius: 16px; background: #fff; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+    .popup-note { text-align: left; max-width: 360px; font-size: 22px; line-height: 1.45; color: #e2e8f0; }
+    .popup-note b { color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <section id="title" class="screen title">
+    <div>
+      <h1>Meeting Room Tracker</h1>
+      <p>Book the shared room in seconds. No messages, no double bookings.</p>
+      <span class="badge">Chrome extension + live dashboard</span>
+    </div>
+  </section>
+
+  <section id="popup" class="screen popup-wrap">
+    <iframe id="popupFrame" class="popup-frame" src="about:blank" title="Extension popup"></iframe>
+    <div class="popup-note">
+      <div><b>Same controls, one click away.</b></div>
+      <div style="margin-top:10px">The toolbar popup shows the room status and your bookings, and opens the full dashboard.</div>
+    </div>
+  </section>
+
+  <section id="end" class="screen title">
+    <div>
+      <h1>Book it. Use it. Free it.</h1>
+      <p>Meeting Room Tracker · session 1 project</p>
+    </div>
+  </section>
+
+  <script>
+    const view = new URLSearchParams(location.search).get('view') || 'title';
+    document.getElementById(view).classList.add('on');
+    if (view === 'popup') {
+      document.getElementById('popupFrame').src = '/popup.html';
+    }
+  </script>
+</body>
+</html>

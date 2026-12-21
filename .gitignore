@@ -14,3 +14,7 @@ Desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# Demo video outputs (generated, not source)
+**/demo-video/out/
+**/demo-video/site/
