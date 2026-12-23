@@ -12,6 +12,7 @@ import json
 import time
 
 
+
 # ─────────────────────────────────────────────────────────────
 # Setup: a simulated agent (no real LLM, responses are hardcoded
 # so the demo is deterministic and teaches the concept)
