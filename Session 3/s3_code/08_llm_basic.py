@@ -6,7 +6,7 @@ Before running:
   pip install google-genai python-dotenv
   Create a .env file next to this script with:
     GEMINI_API_KEY=your-key-here
-    GEMINI_MODEL=gemini-2.5-flash-lite
+    GEMINI_MODEL=gemini-3.5-flash-lite
 """
 from google import genai
 import os
