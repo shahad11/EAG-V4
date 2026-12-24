@@ -1,0 +1,11 @@
+{
+  "name": "stock-news-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension: a Gemini agent that links stock news dates to price moves.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/tools.test.mjs tests/agent.test.mjs",
+    "live": "node tests/live-check.mjs"
+  }
+}

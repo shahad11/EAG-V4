@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Stock News Agent",
+  "version": "1.0.0",
+  "description": "An AI agent that links stock news dates to the price move on each date.",
+  "permissions": ["sidePanel", "storage"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://query1.finance.yahoo.com/*",
+    "https://news.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Stock News Agent"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "options_page": "options.html"
+}
