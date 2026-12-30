@@ -12,6 +12,8 @@ The key is saved in Chrome's local storage for this profile. The `.env` file is 
 
 ## Use
 
+
+
 Type a request in the side panel and click **Run**. Each step appears as a card:
 
 - **Query N**: the prompt sent to Gemini. Expand it to see the full history.
